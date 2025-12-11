@@ -40,6 +40,12 @@ Messages are sent to topic: `bonus_22B030589`
   "year": 2025
 }
 ```
+## Screen Recording
+
+
+https://github.com/user-attachments/assets/025c1d8a-0877-4036-ad9a-8449a7daf7bf
+
+
 
 ## Files submited
 - `script.py` — the full pipeline (scrape, clean, kafka produce, save).
